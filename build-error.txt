@@ -1,0 +1,77 @@
+
+> build:dev
+> node scripts/with-app-env.mjs vite build --mode development
+
+[nitro:vercel] ℹ Using nodejs24.x runtime.
+[nitro:vercel] ℹ Using web entry format.
+vite v8.4.4 building client environment for development...
+transforming...
+✓ 1849 modules transformed.
+rendering chunks...
+computing gzip size...
+.vercel/output/static/assets/jetbrains-mono-greek-500-normal-JpySY46c.woff2           4.28 kB
+.vercel/output/static/assets/jetbrains-mono-cyrillic-500-normal-DmUKJPL_.woff2        5.35 kB
+.vercel/output/static/assets/jetbrains-mono-vietnamese-500-normal-DNRqzVM1.woff       5.47 kB
+.vercel/output/static/assets/jetbrains-mono-greek-500-normal-D7SFKleX.woff            5.72 kB
+.vercel/output/static/assets/barlow-condensed-vietnamese-600-normal-CNlPk46_.woff     6.07 kB
+.vercel/output/static/assets/barlow-vietnamese-400-normal-BFeobeCK.woff               6.09 kB
+.vercel/output/static/assets/barlow-vietnamese-500-normal-GNfB7rCE.woff               6.14 kB
+.vercel/output/static/assets/barlow-vietnamese-600-normal-CA_GiK2e.woff               6.22 kB
+.vercel/output/static/assets/jetbrains-mono-cyrillic-500-normal-DJqRU3vO.woff         7.02 kB
+.vercel/output/static/assets/jetbrains-mono-latin-ext-500-normal-Cut-4mMH.woff2       7.52 kB
+.vercel/output/static/assets/barlow-vietnamese-400-normal-Dpl4UHAZ.woff2              7.58 kB
+.vercel/output/static/assets/barlow-vietnamese-500-normal-zTViEIzf.woff2              7.66 kB
+.vercel/output/static/assets/barlow-condensed-vietnamese-600-normal-A5AYRdjN.woff2    7.69 kB
+.vercel/output/static/assets/barlow-vietnamese-600-normal-DcjprdFV.woff2              7.89 kB
+.vercel/output/static/assets/jetbrains-mono-latin-ext-500-normal-ckzbgY84.woff       10.33 kB
+.vercel/output/static/assets/barlow-condensed-latin-ext-600-normal-Clv9cIcR.woff     11.97 kB
+.vercel/output/static/assets/barlow-latin-ext-400-normal-CvBsJvxq.woff               12.31 kB
+.vercel/output/static/assets/barlow-latin-ext-500-normal-CJPcKP2Q.woff               12.41 kB
+.vercel/output/static/assets/barlow-latin-ext-600-normal-DMVRjfRT.woff               12.60 kB
+.vercel/output/static/assets/barlow-latin-ext-400-normal-HxX4XjxC.woff2              14.26 kB
+.vercel/output/static/assets/barlow-latin-ext-500-normal-DOaysfXq.woff2              14.41 kB
+.vercel/output/static/assets/barlow-condensed-latin-ext-600-normal-18ESti3H.woff2    14.51 kB
+.vercel/output/static/assets/barlow-latin-ext-600-normal-B8NK_A3D.woff2              14.96 kB
+.vercel/output/static/assets/barlow-condensed-latin-600-normal-BFJEwTuo.woff         18.89 kB
+.vercel/output/static/assets/barlow-latin-500-normal-C1h8hMer.woff                   19.51 kB
+.vercel/output/static/assets/barlow-latin-400-normal-fsAxiSwU.woff                   19.58 kB
+.vercel/output/static/assets/barlow-latin-600-normal-CNwfPWQD.woff                   19.88 kB
+.vercel/output/static/assets/jetbrains-mono-latin-500-normal-BWZEU5yA.woff2          21.83 kB
+.vercel/output/static/assets/barlow-latin-500-normal-BPAOfeC8.woff2                  22.00 kB
+.vercel/output/static/assets/barlow-latin-400-normal-qiz4-Cze.woff2                  22.19 kB
+.vercel/output/static/assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2        22.30 kB
+.vercel/output/static/assets/barlow-latin-600-normal-DILqtrty.woff2                  22.77 kB
+.vercel/output/static/assets/jetbrains-mono-latin-500-normal-CJOVTJB7.woff           28.20 kB
+.vercel/output/static/assets/index-CYNBMQK-.css                                      15.96 kB │ gzip:   7.92 kB
+.vercel/output/static/assets/styles-FP_s_VYi.css                                     21.13 kB │ gzip:   4.99 kB
+.vercel/output/static/assets/routes-D5LhVIE-.js                                       0.16 kB │ gzip:   0.15 kB
+.vercel/output/static/assets/index-AHzn2OQh.js                                      441.14 kB │ gzip: 139.25 kB
+
+✗ Build failed in 965ms
+error during build:
+  Build failed with 1 error:
+  
+  Error: [vite]: Rolldown failed to resolve import "@/components/scania/app-shell" from "/workspaces/Scania-loading-app/scania-app/src/routes/index.tsx?tsr-split=component".
+  This is most likely unintended because it can break your application at runtime.
+  If you do want to externalize this module explicitly add it to
+  `build.rolldownOptions.external`
+      at viteLog (file:///workspaces/Scania-loading-app/scania-app/node_modules/vite/dist/node/chunks/node.js:35698:57)
+      at file:///workspaces/Scania-loading-app/scania-app/node_modules/vite/dist/node/chunks/node.js:35735:71
+      at onwarn (file:///workspaces/Scania-loading-app/scania-app/node_modules/@vitejs/plugin-react/dist/index.js:76:7)
+      at file:///workspaces/Scania-loading-app/scania-app/node_modules/vite/dist/node/chunks/node.js:35735:28
+      at onRollupLog (file:///workspaces/Scania-loading-app/scania-app/node_modules/vite/dist/node/chunks/node.js:35730:65)
+      at onLog (file:///workspaces/Scania-loading-app/scania-app/node_modules/vite/dist/node/chunks/node.js:35491:4)
+      at file:///workspaces/Scania-loading-app/scania-app/node_modules/rolldown/dist/shared/create-bundler-option-CsOUL5Op.mjs:71:26
+      at logger (file:///workspaces/Scania-loading-app/scania-app/node_modules/rolldown/dist/shared/create-bundler-option-CsOUL5Op.mjs:62:3)
+      at onLog (file:///workspaces/Scania-loading-app/scania-app/node_modules/rolldown/dist/shared/create-bundler-option-CsOUL5Op.mjs:2949:9)
+      at aggregateBindingErrorsIntoJsError (file:///workspaces/Scania-loading-app/scania-app/node_modules/rolldown/dist/shared/error-CU4ae_tH.mjs:142:18)
+      at unwrapBindingResult (file:///workspaces/Scania-loading-app/scania-app/node_modules/rolldown/dist/shared/error-CU4ae_tH.mjs:110:128)
+      at #build (file:///workspaces/Scania-loading-app/scania-app/node_modules/rolldown/dist/shared/rolldown-CNImjW3M.mjs:120:26)
+      at async buildEnvironment (file:///workspaces/Scania-loading-app/scania-app/node_modules/vite/dist/node/chunks/node.js:35605:66)
+      at async Object.build (file:///workspaces/Scania-loading-app/scania-app/node_modules/vite/dist/node/chunks/node.js:36045:19)
+      at async buildStartViteEnvironments (file:///workspaces/Scania-loading-app/scania-app/node_modules/@tanstack/start-plugin-core/dist/esm/vite/planning.js:109:23)
+      at async Object.buildApp (file:///workspaces/Scania-loading-app/scania-app/node_modules/@tanstack/start-plugin-core/dist/esm/vite/plugin.js:137:8)
+      at async Object.buildApp (file:///workspaces/Scania-loading-app/scania-app/node_modules/vite/dist/node/chunks/node.js:36037:6)
+      at async CAC.<anonymous> (file:///workspaces/Scania-loading-app/scania-app/node_modules/vite/dist/node/cli.js:1045:3) {
+    errors: [Getter/Setter]
+  }
